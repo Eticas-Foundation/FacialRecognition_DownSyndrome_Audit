@@ -1,6 +1,6 @@
 task,metric,group,subgroup,value,notes
 gender,accuracy,DS,,0.717,Significantly below reported benchmark of 0.9744
-gender,accuracy,NoDS,,0.974,Close to reported benchmark
+gender,accuracy,NoDS,,0.900,54/60 correctly classified; below the developer benchmark of 0.9744
 gender,recall,DS,male,1.0,100% of DS men correctly classified
 gender,recall,DS,female,0.433,Only 43.3% of DS women correctly classified
 gender,recall,NoDS,male,1.0,100% of NoDS men correctly classified

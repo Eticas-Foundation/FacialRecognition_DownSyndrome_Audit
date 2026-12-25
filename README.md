@@ -56,7 +56,7 @@ The underestimation of DS women's ages to the point of predicting them as minors
 
 | Task | DS dataset | NoDS dataset | Reported benchmark |
 |---|---|---|---|
-| Gender accuracy | 71.7% | 97.4% | 97.44% |
+| Gender accuracy | 71.7% | 90.0% | 97.44% |
 | Gender recall — women | 43.3% | 80.0% | — |
 | Gender recall — men | 100% | 100% | — |
 | Ethnicity accuracy | 38.3% | 66.7% | 68% |
