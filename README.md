@@ -106,4 +106,7 @@ See `data/README.md` for full provenance, field definitions, and limitations.
 
 ## License
 
-The audit report is © Eticas Foundation (2023). The datasets and analysis code in this repository are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution required: *Eticas Foundation, "Invisible No More: The Impact of Facial Recognition on People with Disabilities," 2023.*
+The audit report is © Eticas Foundation (2023).
+
+- **Datasets and figures:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in `LICENSE-CC-BY-4.0`. Attribution required: *Eticas Foundation, "Invisible No More: The Impact of Facial Recognition on People with Disabilities," 2023*.
+- **Code in the analysis notebook:** MIT, in `LICENSE-MIT`.
